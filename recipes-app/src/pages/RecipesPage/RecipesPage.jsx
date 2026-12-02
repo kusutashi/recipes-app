@@ -112,7 +112,7 @@ export default function RecipesPage() {
                   disabled={page <= 1}
                   onClick={() => handlePageChange(page - 1)}
                 >
-                  ← Попередня
+                    Попередня
                 </button>
               </div>
               <div className="level-item">
@@ -126,7 +126,7 @@ export default function RecipesPage() {
                   disabled={page >= totalPages}
                   onClick={() => handlePageChange(page + 1)}
                 >
-                  Наступна 
+                  Наступна
                 </button>
               </div>
             </nav>
