@@ -86,12 +86,12 @@ export default function RecipePage() {
             <span className="tag is-warning is-light">
               Складність: {difficultyLabel(recipe.difficulty)}
             </span>
-            <span className="tag is-info is-light">⏱ Час: {totalTime} хв</span>
+            <span className="tag is-info is-light"> Час: {totalTime} хв</span>
             <span className="tag is-success is-light">
               ⭐ {recipe.rating} ({recipe.reviewCount} відгуків)
             </span>
-            <span className="tag is-link is-light">🍽 Порцій: {recipe.servings}</span>
-            <span className="tag is-danger is-light">🔥 {recipe.caloriesPerServing} ккал / порція</span>
+            <span className="tag is-link is-light"> Порцій: {recipe.servings}</span>
+            <span className="tag is-danger is-light"> {recipe.caloriesPerServing} ккал / порція</span>
           </div>
 
           <div className="content box">
